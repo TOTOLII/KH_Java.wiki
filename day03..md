@@ -19,9 +19,11 @@
     %.2f : 소수점 아래 2자리 까지만 표시          
         
      
-  **next(),nextint(),nextDouble,nextboolean으로 설정 후 데이터를 입력하고, enter를 넣어도 enter가 들어가지 않는다. 즉, 엔터를 제외한 나머지 값은 남아 있는 상태이다.**          
-  **이때 주의할 점은 nextline()과 같이 사용시, 전에 남아 있던, enter가 같이 들어가서 데이터가 입력되지 않고 넘어간다.**             
-**nextline을 사용할 경우 next 인수 값을 사용한다음, nextline()을 넣어준다.**       
+  **next(),nextint(),nextDouble,nextboolean으로 설정 후 데이터를 입력하고,**         
+  **enter를 넣어도 enter가 들어가지 않는다. 즉, 엔터를 제외한 나머지 값은 남아 있는 상태이다.**          
+  **이때 주의할 점은 nextline()과 같이 사용시, 전에 남아 있던,**       
+  **enter가 같이 들어가서 데이터가 입력되지 않고 넘어간다.**             
+  **nextline을 사용할 경우 next 인수 값을 사용한다음, nextline()을 넣어준다.**       
 
 
           
